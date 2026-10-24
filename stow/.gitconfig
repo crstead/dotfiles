@@ -1,3 +1,8 @@
 [user]
 	email = 38411730+crstead@users.noreply.github.com
 	name = Christopher Stead
+[alias]
+	s = status
+	nb = checkout -b
+	co = checkout
+	ri = "!f() { git rebase -i \"HEAD~$1\"; }; f"
