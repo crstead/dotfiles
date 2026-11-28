@@ -128,6 +128,9 @@ install_packages() {
     vlc
     # Media player. Configuration is managed under stow/.config/vlc.
 
+    snapd
+    # Provides Snap support for Spotify.
+
     unzip
     xz-utils
     gzip
@@ -164,8 +167,13 @@ install_packages() {
 
   echo
   echo "== Installing packages =="
-  sudo apt install -y "${packages[@]}"
+  sudo apt install -y "${packages[@]}" || return 1
 
+  if ! snap list spotify >/dev/null 2>&1; then
+    echo
+    echo "== Installing Spotify =="
+    sudo snap install spotify
+  fi
 }
 
 install_node() {
