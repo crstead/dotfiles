@@ -128,6 +128,9 @@ install_packages() {
     vlc
     # Media player. Configuration is managed under stow/.config/vlc.
 
+    audacity
+    # Audio recording and editing.
+
     snapd
     # Provides Snap support for Spotify.
 
