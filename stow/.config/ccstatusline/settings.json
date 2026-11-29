@@ -27,8 +27,29 @@
         "id": "4",
         "type": "custom-text",
         "customText": ")",
-        "color": "brightBlack",
-        "merge": "no-padding"
+        "color": "brightBlack"
+      },
+      {
+        "id": "5",
+        "type": "custom-text",
+        "customText": "|",
+        "color": "brightBlack"
+      },
+      {
+        "id": "6",
+        "type": "session-usage",
+        "color": "cyan"
+      },
+      {
+        "id": "7",
+        "type": "custom-text",
+        "customText": "|",
+        "color": "brightBlack"
+      },
+      {
+        "id": "8",
+        "type": "weekly-usage",
+        "color": "magenta"
       }
     ],
     [],
