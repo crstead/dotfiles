@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Audacity
+GenericName=Sound Editor
+Comment=Record and edit audio
+TryExec=audacity4portable
+Exec=audacity4portable -platform wayland %U
+Icon=audio-x-generic
+Terminal=false
+MimeType=application/x-audacity;
+Categories=AudioVideo;Audio;AudioVideoEditing;
