@@ -19,3 +19,10 @@ source "$ZSH/oh-my-zsh.sh"
 export EDITOR=nvim
 export VISUAL=nvim
 alias nmr='sudo systemctl restart NetworkManager'
+
+# fnm
+FNM_PATH="/home/crs/.local/share/fnm"
+if [ -d "$FNM_PATH" ]; then
+  export PATH="$FNM_PATH:$PATH"
+  eval "$(fnm env --shell zsh)"
+fi
