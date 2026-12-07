@@ -40,6 +40,7 @@ source "$DOTFILES_DIR/scripts/packages.sh"
 source "$DOTFILES_DIR/scripts/helpers.sh"
 source "$DOTFILES_DIR/scripts/agents.sh"
 source "$DOTFILES_DIR/scripts/firefox.sh"
+source "$DOTFILES_DIR/scripts/keymapp.sh"
 source "$DOTFILES_DIR/scripts/neovim.sh"
 source "$DOTFILES_DIR/scripts/zsh.sh"
 source "$DOTFILES_DIR/scripts/stow.sh"
@@ -106,6 +107,7 @@ install_neovim
 stow_dotfiles
 install_firefox_policy
 install_system_config
+install_keymapp
 
 echo
 echo "== Installation complete =="

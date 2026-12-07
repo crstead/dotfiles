@@ -6,15 +6,15 @@ check_installation() {
   local tools=(apt sudo git stow zsh node npm go cc make cmake ninja gettext
     curl tar unzip xz gzip sha256sum python3 nvim tree-sitter claude codex sway swayidle swaylock waybar
     fuzzel wlsunset mako brightnessctl grim slurp pactl kitty zathura vlc
-    firefox galculator okular pavucontrol thunar file-roller htop nm-connection-editor)
+    firefox galculator okular pavucontrol thunar file-roller htop nm-connection-editor keymapp)
 
   echo "== Checking installer configuration (read-only) =="
 
-  for file in install.sh scripts/packages.sh scripts/firefox.sh scripts/neovim.sh \
+  for file in install.sh scripts/packages.sh scripts/firefox.sh scripts/keymapp.sh scripts/neovim.sh \
     scripts/zsh.sh scripts/stow.sh scripts/helpers.sh scripts/agents.sh scripts/check.sh scripts/add-stow-config.sh \
     stow/.profile stow/.zprofile stow/.zshenv stow/.zshrc \
     stow/.gitconfig stow/.stow-local-ignore stow/.config/nvim/init.lua \
-    system/firefox/policies.json system/90-clamshell.conf; do
+    system/firefox/policies.json system/90-clamshell.conf system/50-zsa.rules; do
     if [[ ! -r "$DOTFILES_DIR/$file" || ! -f "$DOTFILES_DIR/$file" ]]; then
       echo "ERROR: Missing or unreadable source: $file"
       errors=$((errors + 1))

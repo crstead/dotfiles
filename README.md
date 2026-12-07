@@ -57,6 +57,9 @@ See the [Sway configuration](stow/.config/sway/config) for the full set of
 bindings. Open Neovim with `nvim`; its plugins and formatters are provisioned
 on startup. Run `claude` or `codex` to sign in before using either CLI.
 
+On amd64, the installer adds ZSA Keymapp to the application launcher. Reconnect
+your ZSA keyboard after installation to apply the USB access rules.
+
 ### Configure displays
 
 Sway uses the connected displays' default modes and scaling. Put machine-specific
