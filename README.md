@@ -88,13 +88,16 @@ The repository is organized into three directories:
 
 The whole `stow/` directory is one Stow package. For example,
 `stow/.zshrc` links to `~/.zshrc`. Edit managed files directly; their symlinks
-point back into this checkout. Application-generated state is left unmanaged.
+point back into this checkout.
 
-This includes ccstatusline settings, Codex's saved rules, and
-shared agent skills in `~/.agents/skills/` with their `.skill-lock.json` installation
-metadata. Claude skill links in `~/.claude/skills/` point to those shared skills.
-Codex's `config.toml`, credentials, sessions, caches, and databases remain
-local and unmanaged.
+Managed coding-agent configuration includes Claude Code settings, ccstatusline
+settings, Codex's saved rules, and shared agent skills in `~/.agents/skills/`
+with their `.skill-lock.json` installation metadata. Claude skill links in
+`~/.claude/skills/` point to those shared skills.
+
+Application-generated state stays local and unmanaged. This includes Codex's
+`config.toml`, credentials, sessions, caches, and databases, and the UI state
+and history files that Thunar, galculator, and VLC rewrite during use.
 
 After adding or moving files, recreate the links:
 
