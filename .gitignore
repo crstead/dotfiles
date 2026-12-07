@@ -9,7 +9,7 @@
 /stow/.config/galculator/galculator.conf
 /stow/.config/vlc/vlc-qt-interface.conf
 
-# Track only Claude and Codex configuration; credentials and runtime state stay local.
+# Track only Claude settings, shared skill links and Codex rules; credentials and runtime state stay local.
 /stow/.claude/*
 !/stow/.claude/settings.json
 /stow/.claude/skills/*
@@ -28,7 +28,6 @@
 !/stow/.claude/skills/to-tickets
 
 /stow/.codex/*
-!/stow/.codex/config.toml
 !/stow/.codex/rules/
 /stow/.codex/rules/*
 !/stow/.codex/rules/default.rules

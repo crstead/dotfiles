@@ -90,11 +90,11 @@ The whole `stow/` directory is one Stow package. For example,
 `stow/.zshrc` links to `~/.zshrc`. Edit managed files directly; their symlinks
 point back into this checkout. Application-generated state is left unmanaged.
 
-This includes ccstatusline settings, Codex's `config.toml` and saved rules, and
+This includes ccstatusline settings, Codex's saved rules, and
 shared agent skills in `~/.agents/skills/` with their `.skill-lock.json` installation
 metadata. Claude skill links in `~/.claude/skills/` point to those shared skills.
-Codex credentials, sessions, caches, and databases remain local and
-unmanaged.
+Codex's `config.toml`, credentials, sessions, caches, and databases remain
+local and unmanaged.
 
 After adding or moving files, recreate the links:
 
