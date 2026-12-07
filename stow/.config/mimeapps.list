@@ -5,6 +5,7 @@ x-scheme-handler/http=firefox_firefox.desktop;
 x-scheme-handler/https=firefox_firefox.desktop;
 audio/vnd.wave=vlc.desktop
 x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/keymapp=keymapp-handler.desktop
 
 [Added Associations]
 audio/vnd.wave=vlc.desktop;
