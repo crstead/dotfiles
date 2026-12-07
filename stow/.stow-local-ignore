@@ -22,3 +22,8 @@ CVS
 ^/\.config/xfce4/xfconf/xfce-perchannel-xml/thunar\.xml$
 ^/\.config/gtk-3\.0/bookmarks$
 ^/\.config/sway/local\.conf$
+
+# Files the applications rewrite with UI state and history.
+^/\.config/Thunar/accels\.scm$
+^/\.config/galculator/galculator\.conf$
+^/\.config/vlc/vlc-qt-interface\.conf$
