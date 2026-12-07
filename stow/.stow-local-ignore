@@ -27,3 +27,4 @@ CVS
 ^/\.config/Thunar/accels\.scm$
 ^/\.config/galculator/galculator\.conf$
 ^/\.config/vlc/vlc-qt-interface\.conf$
+^/\.codex/config\.toml$
