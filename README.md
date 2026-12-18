@@ -91,13 +91,18 @@ The whole `stow/` directory is one Stow package. For example,
 point back into this checkout.
 
 Managed coding-agent configuration includes Claude Code settings, ccstatusline
-settings, Codex's saved rules, and shared agent skills in `~/.agents/skills/`
-with their `.skill-lock.json` installation metadata. Claude skill links in
-`~/.claude/skills/` point to those shared skills.
+settings, Codex's saved rules and usage status line, and shared agent skills in
+`~/.agents/skills/` with their `.skill-lock.json` installation metadata. Claude
+skill links in `~/.claude/skills/` point to those shared skills.
 
 Application-generated state stays local and unmanaged. This includes Codex's
 `config.toml`, credentials, sessions, caches, and databases, and the UI state
 and history files that Thunar, galculator, and VLC rewrite during use.
+
+The installer registers and selects the Codex usage status line, which shows
+context, five-hour and weekly percentages consumed. To apply those settings on
+an existing installation, run `python3 scripts/configure-codex-statusline.py`
+from the repository and reopen Codex.
 
 After adding or moving files, recreate the links:
 

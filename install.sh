@@ -105,6 +105,7 @@ install_zsh_config
 configure_default_shell
 install_neovim
 stow_dotfiles
+python3 "$DOTFILES_DIR/scripts/configure-codex-statusline.py"
 install_firefox_policy
 install_system_config
 install_keymapp
