@@ -62,6 +62,9 @@ install_packages() {
     sway
     # Wayland compositor and tiling window manager.
 
+    fonts-noto-cjk
+    # Font coverage for Chinese, Japanese and Korean text.
+
     swaybg
     # Displays wallpapers/background images under Sway.
 
