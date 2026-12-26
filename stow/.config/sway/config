@@ -17,6 +17,9 @@ set $right l
 set $term kitty
 include /etc/sway/config-vars.d/*
 
+# Keep the default title font and fall back to Noto for CJK text.
+font "monospace, Noto Sans CJK KR 10"
+
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)

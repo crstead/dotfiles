@@ -9,3 +9,4 @@ x-scheme-handler/keymapp=keymapp-handler.desktop
 
 [Added Associations]
 audio/vnd.wave=vlc.desktop;
+text/x-genie=nvim.desktop;okularApplication_txt.desktop;
