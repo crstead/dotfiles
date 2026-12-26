@@ -15,11 +15,8 @@
 /stow/.claude/skills/*
 !/stow/.claude/skills/
 !/stow/.claude/skills/challenge-plan
-!/stow/.claude/skills/code-review
-!/stow/.claude/skills/domain-modeling
 !/stow/.claude/skills/grill-me
 !/stow/.claude/skills/grill-with-docs
-!/stow/.claude/skills/grilling
 !/stow/.claude/skills/handoff
 !/stow/.claude/skills/implement
 !/stow/.claude/skills/setup-matt-pocock-skills

@@ -101,6 +101,8 @@ settings, Codex's saved rules and usage status line, and shared agent skills in
 and Codex skill links in `~/.claude/skills/` and `~/.codex/skills/` point to
 those shared skills. Keep skill content in `stow/.agents/skills/`; add a link
 for each skill under both `stow/.claude/skills/` and `stow/.codex/skills/`.
+`code-review`, `domain-modeling` and `grilling` are linked for Codex only, because
+Claude gets them from the `mattpocock-skills` plugin.
 
 Application-generated state stays local and unmanaged. This includes Codex's
 `config.toml`, credentials, sessions, caches, and databases, and the UI state

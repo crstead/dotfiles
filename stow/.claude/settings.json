@@ -77,5 +77,29 @@
     }
   },
   "preferredNotifChannel": "notifications_disabled",
-  "autoCompactEnabled": true
+  "autoCompactEnabled": true,
+  "skillOverrides": {
+    "xlsx": "off",
+    "anthropic-skills:xlsx": "off",
+    "pptx": "off",
+    "anthropic-skills:pptx": "off",
+    "docs": "off",
+    "anthropic-skills:docs": "off",
+    "google-workspace": "off",
+    "anthropic-skills:google-workspace": "off",
+    "built-in-browser": "off",
+    "anthropic-skills:built-in-browser": "off",
+    "chrome-browser": "off",
+    "anthropic-skills:chrome-browser": "off",
+    "computer-use": "off",
+    "anthropic-skills:computer-use": "off",
+    "iphone-widget-builder": "off",
+    "anthropic-skills:iphone-widget-builder": "off",
+    "android-widget-builder": "off",
+    "anthropic-skills:android-widget-builder": "off",
+    "morning": "off",
+    "anthropic-skills:morning": "off",
+    "import-memory": "off",
+    "anthropic-skills:import-memory": "off"
+  }
 }
