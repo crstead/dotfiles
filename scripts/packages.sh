@@ -146,6 +146,7 @@ install_packages() {
     # Waybar actions use htop and nm-connection-editor.
 
     xdg-utils
+    xdg-user-dirs
     # Desktop integration utilities (xdg-open, default applications, MIME associations)
 
     firefox

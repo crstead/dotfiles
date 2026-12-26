@@ -44,6 +44,7 @@ source "$DOTFILES_DIR/scripts/keymapp.sh"
 source "$DOTFILES_DIR/scripts/neovim.sh"
 source "$DOTFILES_DIR/scripts/zsh.sh"
 source "$DOTFILES_DIR/scripts/stow.sh"
+source "$DOTFILES_DIR/scripts/user-dirs.sh"
 
 configure_default_shell() {
   echo
@@ -105,6 +106,7 @@ install_zsh_config
 configure_default_shell
 install_neovim
 stow_dotfiles
+configure_user_dirs
 python3 "$DOTFILES_DIR/scripts/configure-codex-statusline.py"
 install_firefox_policy
 install_system_config

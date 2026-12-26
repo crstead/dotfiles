@@ -38,6 +38,11 @@ The installer installs packages and development tools, links the configuration,
 sets Zsh as the default shell, and applies system-wide settings. Reboot afterward
 to apply the shell and lid-switch changes.
 
+The installer configures `~/documents` and `~/downloads` as the XDG user
+directories. Existing `~/Documents` and `~/Downloads` folders are renamed with
+their contents intact. If both versions of a folder exist, resolve the conflict
+before running the installer again.
+
 ## Use
 
 Logging in locally on TTY1 starts Sway automatically. `Super` is the Windows
