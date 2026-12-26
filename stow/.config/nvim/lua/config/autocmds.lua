@@ -75,6 +75,14 @@ vim.api.nvim_create_autocmd("LspAttach", {
 			buffer = args.buf,
 			desc = "Show hover/type info",
 		})
+		vim.keymap.set("n", "gd", vim.lsp.buf.definition, {
+			buffer = args.buf,
+			desc = "Go to definition",
+		})
+		vim.keymap.set("n", "grr", "<cmd>Telescope lsp_references<CR>", {
+			buffer = args.buf,
+			desc = "Find references",
+		})
 		vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename, {
 			buffer = args.buf,
 			desc = "[R]e[n]ame",

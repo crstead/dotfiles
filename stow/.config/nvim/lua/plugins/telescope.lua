@@ -24,6 +24,14 @@ return {
 					hidden = true,
 					follow = true,
 				},
+				lsp_references = {
+					theme = "dropdown",
+					previewer = false,
+					jump_type = "never",
+					include_current_line = true,
+					include_declaration = true,
+					file_ignore_patterns = {},
+				},
 			},
 		},
 		keys = {
