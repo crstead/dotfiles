@@ -31,6 +31,19 @@ return {
 					include_current_line = true,
 					include_declaration = true,
 					file_ignore_patterns = {},
+					entry_maker = function(item)
+						local entry = require("telescope.make_entry").gen_from_quickfix()(item)
+						local display = entry.display
+						entry.display = function(self, picker)
+							local text, highlights = display(self)
+							local current_file = vim.api.nvim_buf_get_name(picker.original_bufnr)
+							if self.filename == current_file then
+								return text, { { { 0, #text }, "Visual" } }
+							end
+							return text, highlights
+						end
+						return entry
+					end,
 				},
 			},
 		},
