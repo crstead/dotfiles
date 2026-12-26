@@ -92,7 +92,7 @@ install_system_config() {
     return 1
 
   echo "Clamshell configuration installed."
-  echo "Reboot to apply the updated lid-switch settings."
+  echo "Reboot to apply the updated power-button and lid-switch settings."
 }
 
 

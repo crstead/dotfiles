@@ -36,7 +36,7 @@ Install:
 
 The installer installs packages and development tools, links the configuration,
 sets Zsh as the default shell, and applies system-wide settings. Reboot afterward
-to apply the shell and lid-switch changes.
+to apply the shell, power-button, and lid-switch changes.
 
 The installer configures `~/documents` and `~/downloads` as the XDG user
 directories. Existing `~/Documents` and `~/Downloads` folders are renamed with
