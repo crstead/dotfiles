@@ -4,6 +4,7 @@ return {
 		opts = {
 			ensure_installed = {
 				"gopls",
+				"templ",
 			},
 			automatic_enable = true,
 		},

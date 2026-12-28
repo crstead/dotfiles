@@ -8,6 +8,7 @@ require("nvim-treesitter").install({
 	"rust",
 	"c",
 	"go",
+	"templ",
 	"html",
 	"css",
 	"javascript",
